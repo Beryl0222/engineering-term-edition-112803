@@ -12,3 +12,7 @@
 {"id":"G03","kind":"术语释义","body":"浮储裕度：留给浮充回补的预留容量，单位 kWh。编辑已收件。","refs":["D04"],"attrs":{"scope":"手册乙/新工况","approval":"释义已确认"}}
 {"id":"E01","kind":"手册存档","body":"手册甲仅含回放与旧规范试验。第4页 window depth 按 G-24。","refs":["S01","T01"],"attrs":{"published":"2026-05-01","edition":"手册甲"}}
 {"id":"C01","kind":"释义确认","body":"图丁缺失的上节是应急第 2 节。最低说的是未使用比例。只确认图丁左表，回放标签尚待追证。","refs":["G02","S03"],"attrs":{"at":"2026-08-03"}}
+{"id":"D05","kind":"稿件","body":"验收摘页，引‘详见图丙’。检修工位只领取此页。图丙左图深度超八成即停止本次放电检查。","refs":["D01","G01"],"attrs":{"section":"验收摘页","standalone":true,"lang":"zh","edition":"手册乙"}}
+{"id":"T03","kind":"候选译句","body":"Check the depth against Figure C. Stop above 80%.","refs":["D05","G01"],"attrs":{"language":"en","approval":"送审","section":"验收摘页"}}
+{"id":"T04","kind":"候选译句","body":"Stop this discharge check above 80% of nominal full charge already discharged (instantaneous depth of discharge, G-26).","refs":["D05","S02"],"attrs":{"language":"en","approval":"送审","section":"验收摘页"}}
+{"id":"H01","kind":"流通计划","body":"整册送值班室。验收摘页单给检修工位；历史回放摘页单给档案员。","refs":["D05","D02","D03"],"attrs":{"edition":"手册乙","deliverables":["整册","验收摘页","历史回放摘页"]}}
